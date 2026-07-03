@@ -30,7 +30,7 @@ export const isAuth = async (req, res, next) => { // next 매개변수는 다음
         console.log("user.id: ", user.id)
         console.log("user.userid: ", user.userid)
         req.id = user.id
-        req.token = token
+        console.log(req.id)
         next()
     })
 
